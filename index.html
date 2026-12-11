@@ -3,20 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WILD ORIGIN | Surf School in Tamraght & Taghazout</title>
+<title>WILD ORIGIN | Surf School in Tamraght &amp; Taghazout</title>
 <link href="https://googleapis.com" rel="stylesheet">
 <style>
 :root{--coral:#ff5a5f;--ocean:#123c49;--light:#e6f3f7;--sand:#faf8f5;--dark:#162226}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
 body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--dark);line-height:1.6}
-nav{position:fixed;top:0;width:100%;z-index:99;display:flex;justify-content:space-between;align-items:center;padding:12px 5%;background:rgba(18,60,73,0.95)}
-.logo{font-family:'Bebas Neue',sans-serif;font-size:1.7rem;color:#fff;letter-spacing:2px;text-decoration:none}
-.btn{background:var(--coral);color:#fff;padding:9px 18px;border-radius:50px;text-decoration:none;font-weight:700;font-size:.8rem;border:none;cursor:pointer;display:inline-block}
-.hero{min-height:85vh;background:linear-gradient(rgba(12,35,44,.5),rgba(12,35,44,.75)),url('https://unsplash.com') center/cover;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:100px 20px 50px}
-.hero h1{font-family:'Bebas Neue',sans-serif;font-size:2.7rem;line-height:1.1;margin-bottom:15px}
-.hero p{font-size:.98rem;max-width:550px;margin-bottom:25px}
+nav{position:absolute;top:0;width:100%;z-index:99;display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:transparent}
+.logo{font-family:'Amatic SC',cursive;font-size:2.1rem;color:#fff;letter-spacing:2px;text-decoration:none}
+.nav-right{display:flex;align-items:center;gap:14px}
+.menu-icon{color:#fff;font-size:1.7rem;cursor:pointer;line-height:1}
+.btn{background:var(--coral);color:#fff;padding:8px 18px;border-radius:50px;text-decoration:none;font-weight:700;font-size:.82rem;border:none;cursor:pointer;display:inline-block;letter-spacing:1px}
+.hero{min-height:100vh;background:linear-gradient(rgba(12,35,44,.25),rgba(12,35,44,.55)),url('https://unsplash.com') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:flex-end;text-align:right;color:#fff;padding:110px 6% 50px}
+.hero h1{font-family:'Amatic SC',cursive;font-weight:400;font-size:clamp(3rem,9vw,4.8rem);line-height:1.05;margin-bottom:18px;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.hero p{font-size:1rem;max-width:480px;margin-bottom:30px;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.hero .btn{font-family:'Amatic SC',cursive;font-size:1.65rem;padding:10px 38px;letter-spacing:2px}
 section{padding:55px 5%}
-.title{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;color:var(--ocean);text-align:center;margin-bottom:20px}
+.title{font-family:'Amatic SC',cursive;font-size:2.8rem;color:var(--ocean);text-align:center;margin-bottom:20px}
 .box{max-width:900px;margin:0 auto 25px;background:var(--light);padding:20px;border-radius:18px}
 .stage{background:#fff;border-radius:15px;padding:18px;display:flex;justify-content:space-around;align-items:center;margin-bottom:15px}
 .item{text-align:center}
@@ -32,10 +35,20 @@ input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:9px;mar
 </head>
 <body>
 
-<nav><a href="#" class="logo">WILD ORIGIN</a><a href="#book" class="btn">BOOK NOW</a></nav>
+<nav>
+  <a href="#" class="logo">WILD ORIGIN</a>
+  <div class="nav-right">
+    <a href="#book" class="btn">BOOK NOW</a>
+    <a href="#gear" class="menu-icon">☰</a>
+  </div>
+</nav>
 
 <header class="hero">
-<h1>SURF LESSONS IN TAMRAGHT &amp; TAGHAZOUT, MOROCCO</h1>
+  <h1>SURF LESSONS WITH THE BEST SURF SCHOOL IN TAMRAGHT &amp; TAGHAZOUT, MOROCCO</h1>
+  <p>Surf and surfskate lessons with a certified local coach, on the waves he grew up riding. Beginners to progressing surfers welcome.</p>
+  <a href="#book" class="btn">BOOK A LESSON</a>
+</header>
+
 <p>Born and raised on these waves. Certified local surf &amp; surfskate coach for beginners and progressing surfers.</p>
 <a href="#book" class="btn">BOOK A LESSON</a>
 </header>
