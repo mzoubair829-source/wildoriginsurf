@@ -3,124 +3,124 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WILD ORIGIN | Surf School in Tamraght & Taghazout, Morocco</title>
+<title>WILD ORIGIN | Surf School in Tamraght & Taghazout</title>
 <link href="https://googleapis.com" rel="stylesheet">
 <style>
-:root{--coral:#ff5a5f;--coral-dark:#e0484d;--ocean:#1a4b5c;--ocean-light:#e6f4f8;--sand:#faf8f5;--dark:#1d292e;--gray:#5a6970}
+:root{--coral:#ff5a5f;--ocean:#123c49;--light:#e6f3f7;--sand:#faf8f5;--dark:#162226}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:'Montserrat',sans-serif;color:var(--dark);background:#fff;line-height:1.6;overflow-x:hidden}
-nav{position:fixed;top:0;width:100%;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:15px 5%;background:rgba(26,75,92,0.92);backdrop-filter:blur(8px)}
-.logo{font-family:'Amatic SC',cursive;font-size:2.2rem;color:#fff;letter-spacing:2px;text-decoration:none}
-.nav-links{display:flex;gap:18px;align-items:center}
-.nav-links a{color:#fff;text-decoration:none;font-size:.82rem;font-weight:600;text-transform:uppercase}
-.btn-coral{background:var(--coral);color:#fff;padding:10px 22px;border-radius:50px;text-decoration:none;font-weight:700;font-size:.85rem;letter-spacing:1px;transition:.3s;border:none;cursor:pointer;display:inline-block;text-transform:uppercase}
-.hero{min-height:100vh;background:linear-gradient(rgba(15,45,56,.45),rgba(15,45,56,.65)),url('https://unsplash.com') center/cover no-repeat;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:100px 20px 60px}
-.hero h1{font-family:'Amatic SC',cursive;font-size:clamp(3.2rem,8vw,5.4rem);line-height:1.05;letter-spacing:2px;max-width:900px;margin-bottom:20px;text-shadow:0 4px 15px rgba(0,0,0,.3)}
-.hero p{font-size:clamp(1rem,2.5vw,1.2rem);max-width:650px;margin-bottom:35px}
-.hero .btn-coral{font-size:1.1rem;padding:15px 38px;box-shadow:0 10px 25px rgba(255,90,95,.4)}
-section{padding:75px 6%}
-.section-title{font-family:'Amatic SC',cursive;font-size:3.3rem;color:var(--ocean);text-align:center;margin-bottom:8px;letter-spacing:1.5px}
-.title-line{width:60px;height:4px;background:var(--coral);margin:0 auto 28px;border-radius:2px}
-.section-sub{text-align:center;max-width:700px;margin:0 auto 45px;color:var(--gray);font-size:.98rem}
-.about{background:var(--sand)}
-.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:35px;align-items:center;max-width:1100px;margin:0 auto}
-.about-img{width:100%;border-radius:20px;box-shadow:0 15px 35px rgba(0,0,0,.1);object-fit:cover;height:400px}
-.about-text h3{color:var(--coral);font-size:.9rem;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px}
-.about-text h2{font-family:'Amatic SC',cursive;font-size:2.9rem;color:var(--ocean);margin-bottom:14px}
-.about-text p{margin-bottom:14px;font-size:.96rem}
-.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.badge{background:#fff;border:1px solid #e0dcd5;padding:7px 14px;border-radius:30px;font-size:.82rem;font-weight:600;color:var(--ocean)}
-.gear-section{background:#fff}
-.gear-container{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:30px;background:var(--ocean-light);padding:25px;border-radius:25px;box-shadow:0 15px 40px rgba(26,75,92,.08)}
-.visual-stage{background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:350px}
-.stage-row{display:flex;justify-content:space-around;align-items:center;width:100%;gap:12px;margin:12px 0}
-.board-box,.suit-box{flex:1;display:flex;flex-direction:column;align-items:center}
-#surfboard-svg{transition:all .45s cubic-bezier(.34,1.56,.64,1);filter:drop-shadow(0 12px 15px rgba(0,0,0,.15))}
-#wetsuit-svg{transition:all .35s ease;filter:drop-shadow(0 10px 12px rgba(0,0,0,.12))}
-.gear-tag{margin-top:12px;background:var(--ocean);color:#fff;padding:5px 12px;border-radius:20px;font-size:.76rem;font-weight:700}
-.beginner-badge{background:#e1f7e7;color:#157347;padding:8px 14px;border-radius:10px;font-size:.8rem;font-weight:700;margin-top:14px;display:inline-block}
-.controls-panel{display:flex;flex-direction:column;justify-content:center;gap:16px}
-.control-group label{display:block;font-weight:700;font-size:.85rem;color:var(--ocean);margin-bottom:7px;text-transform:uppercase}
-.btn-group{display:flex;flex-wrap:wrap;gap:7px}
-.opt-btn{background:#fff;border:2px solid #cde2e8;color:var(--dark);padding:8px 13px;border-radius:11px;font-weight:600;font-size:.8rem;cursor:pointer;transition:.2s}
-.opt-btn.active{background:var(--ocean);color:#fff;border-color:var(--ocean)}
-.features{background:var(--sand)}
-.features-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.feature-card{background:#fff;padding:25px 18px;border-radius:18px;text-align:center;box-shadow:0 8px 25px rgba(0,0,0,.04)}
-.feature-icon{font-size:2.3rem;margin-bottom:10px;display:block}
-.feature-card h4{color:var(--ocean);font-size:.98rem;margin-bottom:6px;text-transform:uppercase}
-.feature-card p{color:var(--gray);font-size:.85rem}
-.map-section{background:var(--ocean-light)}
-.map-wrapper{max-width:950px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:center}
-.schematic-svg{width:100%;max-width:420px;margin:0 auto;display:block;border-radius:20px;box-shadow:0 12px 30px rgba(26,75,92,.12);background:#d9eef5}
-.spot-list{display:flex;flex-direction:column;gap:14px}
-.spot-item{background:#fff;padding:15px 18px;border-radius:14px;border-left:5px solid var(--coral)}
-.spot-item h4{color:var(--ocean);font-size:.98rem;margin-bottom:4px}
-.spot-item p{font-size:.85rem;color:var(--gray)}
-.booking{background:#fff}
-.booking-box{max-width:650px;margin:0 auto;background:var(--sand);padding:28px;border-radius:22px;box-shadow:0 15px 35px rgba(0,0,0,.06)}
-.form-row{margin-bottom:15px}
-.form-row label{display:block;font-weight:600;font-size:.86rem;margin-bottom:6px;color:var(--ocean)}
-.form-row input,.form-row select{width:100%;padding:12px 14px;border:1px solid #d5d0c8;border-radius:10px;font-family:inherit;font-size:.94rem;background:#fff}
-.selected-summary{background:var(--ocean-light);padding:13px;border-radius:10px;font-size:.86rem;color:var(--ocean);font-weight:600;margin-bottom:18px}
-.wa-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;box-shadow:0 8px 20px rgba(37,211,102,.4);z-index:999;text-decoration:none}
-footer{background:var(--dark);color:#fff;text-align:center;padding:30px 20px;font-size:.86rem}
-footer span{color:var(--coral)}
-@media(max-width:650px){.nav-links a:not(.btn-coral){display:none}section{padding:55px 5%}}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--dark);line-height:1.6}
+nav{position:fixed;top:0;width:100%;z-index:99;display:flex;justify-content:space-between;align-items:center;padding:12px 5%;background:rgba(18,60,73,0.95)}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:1.7rem;color:#fff;letter-spacing:2px;text-decoration:none}
+.btn{background:var(--coral);color:#fff;padding:9px 18px;border-radius:50px;text-decoration:none;font-weight:700;font-size:.8rem;border:none;cursor:pointer;display:inline-block}
+.hero{min-height:85vh;background:linear-gradient(rgba(12,35,44,.5),rgba(12,35,44,.75)),url('https://unsplash.com') center/cover;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:100px 20px 50px}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:2.7rem;line-height:1.1;margin-bottom:15px}
+.hero p{font-size:.98rem;max-width:550px;margin-bottom:25px}
+section{padding:55px 5%}
+.title{font-family:'Bebas Neue',sans-serif;font-size:2.4rem;color:var(--ocean);text-align:center;margin-bottom:20px}
+.box{max-width:900px;margin:0 auto 25px;background:var(--light);padding:20px;border-radius:18px}
+.stage{background:#fff;border-radius:15px;padding:18px;display:flex;justify-content:space-around;align-items:center;margin-bottom:15px}
+.item{text-align:center}
+.tag{display:inline-block;margin-top:8px;background:var(--ocean);color:#fff;padding:4px 10px;border-radius:15px;font-size:.75rem;font-weight:700}
+.grp{margin-bottom:12px}
+.grp b{display:block;font-size:.8rem;color:var(--ocean);margin-bottom:5px}
+.opt{background:#fff;border:2px solid #cde2e8;padding:7px 11px;border-radius:9px;font-weight:700;font-size:.75rem;margin:2px;cursor:pointer}
+.opt.active{background:var(--ocean);color:#fff;border-color:var(--ocean)}
+.map-svg{width:100%;max-width:380px;margin:0 auto;display:block;border-radius:16px;background:#d9eef5}
+.card{background:#fff;padding:14px;border-radius:12px;border-left:4px solid var(--coral);margin-top:12px}
+input,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:9px;margin-bottom:12px;font-size:.9rem}
 </style>
 </head>
 <body>
 
-<nav>
-  <a href="#" class="logo">WILD ORIGIN</a>
-  <div class="nav-links">
-    <a href="#about">About Me</a>
-    <a href="#gear">Boards &amp; Wetsuits</a>
-    <a href="#trips">Trips &amp; Map</a>
-    <a href="#book" class="btn-coral">Book Now</a>
-  </div>
-</nav>
+<nav><a href="#" class="logo">WILD ORIGIN</a><a href="#book" class="btn">BOOK NOW</a></nav>
 
 <header class="hero">
-  <h1>SURF LESSONS WITH THE BEST SURF SCHOOL IN TAMRAGHT &amp; TAGHAZOUT, MOROCCO</h1>
-  <p>Surf and surfskate lessons with a certified local coach, on the waves he grew up riding. Beginners to progressing surfers welcome.</p>
-  <a href="#book" class="btn-coral">BOOK A LESSON</a>
+<h1>SURF LESSONS IN TAMRAGHT &amp; TAGHAZOUT, MOROCCO</h1>
+<p>Born and raised on these waves. Certified local surf &amp; surfskate coach for beginners and progressing surfers.</p>
+<a href="#book" class="btn">BOOK A LESSON</a>
 </header>
 
-<section id="about" class="about">
-  <div class="about-grid">
-    <img src="https://unsplash.com" alt="Local Surf Coach Morocco" class="about-img">
-    <div class="about-text">
-      <h3>Born &amp; Raised on These Waves</h3>
-      <h2>HELLO, I'M YOUR LOCAL SURF COACH</h2>
-      <p>I was born and raised right here between the ocean cliffs of <strong>Tamraght and Taghazout</strong>. Surfing isn't just my job—it's my life and heritage. Since I was a kid, I have spent every single day reading the Atlantic swells, tides, and winds along our coastline.</p>
-      <p>At <strong>Wild Origin</strong>, you don't just get a standard lesson. I personally take you to the safest and best waves for your exact level, teach you proper ocean safety, and share authentic Moroccan hospitality.</p>
-      <div class="badges">
-        <span class="badge">🏄‍♂️ Certified Local Coach</span>
-        <span class="badge">🌊 Born &amp; Raised in Taghazout</span>
-        <span class="badge">🛹 Surfskate Coaching</span>
-        <span class="badge">🚐 Pick-up Included</span>
-      </div>
-    </div>
-  </div>
+<section style="background:var(--sand)">
+<h2 class="title">ABOUT ME • LOCAL COACH</h2>
+<p style="max-width:700px;margin:0 auto;text-align:center">I was born and raised right here between Tamraght and Taghazout. Since childhood, I have ridden these Atlantic waves every day. At Wild Origin, I guide you to the safest spots for your level with boards, wetsuits, and pick-up included.</p>
 </section>
 
-<section id="gear" class="gear-section">
-  <h2 class="section-title">CHOOSE YOUR BOARD &amp; WETSUIT</h2>
-  <div class="title-line"></div>
-  <p class="section-sub">Test and customize your quiver before you arrive. Select the surfboard shape, beginner-friendly lengths (7'0" to 8'4"), and wetsuit style &amp; size.</p>
+<section id="gear">
+<h2 class="title">CHOOSE BOARD &amp; WETSUIT</h2>
+<div class="box">
+<div class="stage">
+<div class="item">
+<svg id="b-svg" width="75" height="190" viewBox="0 0 100 280" style="transition:.4s"><path id="b-path" d="M50,5 C85,45 90,165 75,265 Q50,275 25,265 C10,165 15,45 50,5 Z" fill="#4ecdc4" stroke="#123c49" stroke-width="3"/><line x1="50" y1="8" x2="50" y2="268" stroke="#fff" stroke-width="2"/></svg><br>
+<span class="tag" id="b-tag">Softboard • 8'0"</span>
+</div>
+<div class="item">
+<svg id="s-svg" width="90" height="180" viewBox="0 0 140 260"><path id="s-body" d="M45,25 L95,25 L125,85 L110,95 L92,60 L92,140 L105,245 L82,245 L70,155 L58,245 L35,245 L48,140 L48,60 L30,95 L15,85 Z" fill="#162226"/><path id="s-panel" d="M52,30 L88,30 L85,85 L55,85 Z" fill="#ff5a5f"/></svg><br>
+<span class="tag" id="s-tag">Fullsuit • M</span>
+</div>
+</div>
+<div class="grp"><b>1. Surfboard Style:</b>
+<button type="button" class="opt active" onclick="setB('Softboard','#4ecdc4','M50,5 C85,45 90,165 75,265 Q50,275 25,265 C10,165 15,45 50,5 Z',this)">Softboard</button>
+<button type="button" class="opt" onclick="setB('Funboard','#ffbe0b','M50,5 C82,55 85,165 70,268 Q50,275 30,268 C15,165 18,55 50,5 Z',this)">Funboard</button>
+<button type="button" class="opt" onclick="setB('Longboard','#3a86ff','M50,4 C84,35 84,180 74,268 Q50,276 26,268 C16,180 16,35 50,4 Z',this)">Longboard</button>
+<button type="button" class="opt" onclick="setB('Shortboard','#ff5a5f','M50,5 C78,75 82,165 65,270 L50,262 L35,270 C18,165 22,75 50,5 Z',this)">Shortboard</button>
+</div>
+<div class="grp"><b>2. Beginner &amp; Progressing Sizes:</b>
+<button type="button" class="opt" onclick="setBS('7\'0&quot;',0.88,this)">7'0"</button>
+<button type="button" class="opt" onclick="setBS('7\'6&quot;',0.94,this)">7'6"</button>
+<button type="button" class="opt active" onclick="setBS('8\'0&quot;',1.0,this)">8'0"</button>
+<button type="button" class="opt" onclick="setBS('8\'4&quot;',1.06,this)">8'4"</button>
+</div>
+<div class="grp"><b>3. Wetsuit Style:</b>
+<button type="button" class="opt active" onclick="setS('Fullsuit','#162226','#ff5a5f',true,this)">Fullsuit</button>
+<button type="button" class="opt" onclick="setS('Ocean Pro','#123c49','#4ecdc4',true,this)">Ocean Pro</button>
+<button type="button" class="opt" onclick="setS('Shorty','#162226','#ffbe0b',false,this)">Shorty</button>
+</div>
+<div class="grp"><b>4. Wetsuit Size:</b>
+<button type="button" class="opt" onclick="setSZ('XS',this)">XS</button>
+<button type="button" class="opt" onclick="setSZ('S',this)">S</button>
+<button type="button" class="opt active" onclick="setSZ('M',this)">M</button>
+<button type="button" class="opt" onclick="setSZ('L',this)">L</button>
+<button type="button" class="opt" onclick="setSZ('XL',this)">XL</button>
+</div>
+</div>
+</section>
 
-  <div class="gear-container">
-    <div class="visual-stage">
-      <div class="stage-row">
-        <div class="board-box">
-          <svg id="surfboard-svg" width="85" height="215" viewBox="0 0 100 280">
-            <path id="board-shape" d="M50,5 C85,45 90,165 75,265 Q50,275 25,265 C10,165 15,45 50,5 Z" fill="#4ecdc4" stroke="#1a4b5c" stroke-width="3"/>
-            <line x1="50" y1="8" x2="50" y2="268" stroke="rgba(255,255,255,0.6)" stroke-width="3"/>
-          </svg>
-          <span class="gear-tag" id="board-label">Softboard • 8'0"</span>
-        </div>
+<section style="background:var(--light)">
+<h2 class="title">EXPLORE BEYOND THE WAVES</h2>
+<svg class="map-svg" viewBox="0 0 400 360">
+<path d="M0,0 L110,0 L130,90 L150,165 L165,205 L195,245 L250,330 L270,360 L0,360 Z" fill="#a8d8ea"/>
+<path d="M110,0 L130,90 L150,165 L165,205 L195,245 L250,330 L270,360 L400,360 L400,0 Z" fill="#f6efe6"/>
+<path d="M195,245 Q260,230 330,185" fill="none" stroke="#123c49" stroke-width="3"/>
+<text x="15" y="260" fill="#123c49" font-size="11" font-weight="700">ATLANTIC OCEAN</text>
+<circle cx="130" cy="90" r="6" fill="#ff5a5f"/><text x="142" y="94" font-size="12" font-weight="700">Timlaline (Desert)</text>
+<circle cx="150" cy="165" r="5" fill="#123c49"/><text x="162" y="169" font-size="11">Aghroud</text>
+<circle cx="165" cy="205" r="5" fill="#123c49"/><text x="177" y="209" font-size="12" font-weight="700">Taghazout</text>
+<circle cx="195" cy="245" r="7" fill="#123c49"/><text x="208" y="250" font-size="13" font-weight="800" fill="#123c49">Tamraght</text>
+<circle cx="330" cy="185" r="6" fill="#4ecdc4"/><text x="255" y="172" font-size="12" font-weight="700">Paradise Valley</text>
+<circle cx="250" cy="330" r="5" fill="#555"/><text x="262" y="334" font-size="12">Agadir</text>
+</svg>
+<div style="max-width:500px;margin:15px auto 0">
+<div class="card"><b>🏜️ Timlaline Desert Dunes</b><p style="font-size:.85rem">Golden Sahara dunes meeting the ocean—surf &amp; sandboarding.</p></div>
+<div class="card"><b>🌴 Paradise Valley</b><p style="font-size:.85rem">Day trip inland to palm gorges and natural emerald river pools.</p></div>
+</div>
+</section>
 
-        <div class="suit-box">
-          <svg id="wetsuit-svg" width="105" height="205" viewBox="0 0 140 260">
-            <path id="suit-body" d="M45,25 L95,25 L125,85 L110,95 L92,60 L92,140 L105,245 L82,245 L70,155 L58,245 L35,245 L48,140 L48,60 L30,95 L15,85 Z" fill="#1d292e"/>
+<section id="book">
+<h2 class="title">BOOK YOUR SESSION</h2>
+<div class="box" style="background:var(--sand);max-width:500px">
+<p id="sum" style="font-size:.85rem;font-weight:700;color:var(--ocean);margin-bottom:12px">Selected: Softboard (8'0") + Fullsuit (M)</p>
+<input id="nm" placeholder="Your Name">
+<select id="pk"><option>Surf Lesson (2h + Gear)</option><option>Surf + Surfskate</option><option>Timlaline Desert / Paradise Valley</option></select>
+<input id="dt" placeholder="Date &amp; Number of People">
+<button type="button" class="btn" style="width:100%;padding:14px" onclick="wa()">BOOK VIA WHATSAPP 📲</button>
+</div>
+</section>
+
+<script>
+let g={bt:"Softboard",bs:"8'0\"",ss:"Fullsuit",sz:"M"};
+function u(){document.getElementById('b-tag').innerText=g.bt+" • "+g.bs;document.getElementById('s-tag').innerText=g.ss+" • "+g.sz;document.getElementById('sum').innerText="Selected: "+g.bt+" ("+g.bs+") + "+g.ss+" ("+g.sz+")";}
+function a(b){b.parentElement.querySelectorAll('.opt').forEach(x=>x.classList.remove('active'));b.classList.add('active');}
+function setB(t,c,d,b){g.bt=t;a(b);let p=document.getElementById('b-path');p.setAttribute('fill',c);p.setAttribute('d',d);u();}
+function setBS(z,sc,b){g.bs=z;a(b);let s=document.getElementById('b-svg');s.style.transform="scale("+sc+") rotate(-6deg)";setTimeout(()=>s.style.transform="scale("+sc+") rotate(0deg)",250);u();}
+function setS(st,mc,pc,f,b){g.ss=st;a(b);document.getElementById('s-body').setAttribute('fill',mc);document.getElementById('s-panel').setAttribute('fill',pc);document.getElementById('s-body').setAttribute('d',f?'M45,25 L95,25 L125,85 L110,95 L92,60 L92,140 L105,245 L82,245 L70,155 L58,245 L35,245 L48,140 L48,60 L30,95 L15,85 Z':'M45,25 L95,25 L118,65 L103,75 L92,55 L92,140 L98,185 L76,185 L70,155 L64,185 L42,185 L48,140 L48,55 L37,75 L22,65 Z');u();}
+function setSZ(z,b){g.sz=z;a(b);u();}
